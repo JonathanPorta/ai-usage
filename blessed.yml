@@ -16,7 +16,7 @@ capabilities: [ai-rules-subtree, sha-pinning, ui-design-system, blessed-scripts,
 tracked_dependencies:
   ai_rules:
     origin: https://github.com/JonathanPorta/ai-rules
-    tag: v0.13.1
+    tag: v0.13.3
   # Installed from the signed public export pinned in .blessed/export.env
   # (make sync-scripts); the values are its SOURCE.json source pins.
   blessed_checkers:
