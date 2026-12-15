@@ -1,5 +1,29 @@
 # ai-usage
 
+**Which AI coding tool has room for your next run?** Check quotas and reset
+times from the macOS menu bar, compare daily token counts, and track work
+and personal Claude accounts separately.
+
+[Screenshot tour](docs/SCREENSHOTS.md) · [Try with sample data](docs/SCREENSHOTS.md#try-it-with-sample-data) · [Install](#install) · [Menu bar app](#macos-menu-bar-app)
+
+<p align="center">
+  <a href="docs/SCREENSHOTS.md#menu-bar-overview"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/design/app/references/popover-overview-success-at-limit-dark.png">
+    <img width="32%" src="docs/design/app/references/popover-overview-success-at-limit-light.png" alt="Codex has reached its weekly limit. Grok Build has used 18% of its credits and Claude Code has used 65% of its weekly allowance.">
+  </picture></a>
+  <a href="docs/SCREENSHOTS.md#daily-tokens"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/design/app/references/theme-detail-provider-tokens-dark.png">
+    <img width="32%" src="docs/design/app/references/theme-detail-provider-tokens-light.png" alt="Claude Code shows 20% of the five-hour limit used, 65% of the weekly limit used, and seven days of input and output tokens.">
+  </picture></a>
+  <a href="docs/SCREENSHOTS.md#quota-resets"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/design/app/references/theme-detail-provider-dark.png">
+    <img width="32%" src="docs/design/app/references/theme-detail-provider-light.png" alt="The Claude work account has used 12% of its weekly limit. The quota chart shows five resets in 24 hours.">
+  </picture></a>
+</p>
+
+*In this example, Codex has hit its weekly limit with three days to go.
+Claude Code has used 65% of its weekly allowance and Claude (work) just 12%.*
+
 `ai-usage` is a zero-inference usage collector for AI coding tools on macOS. It
 records token activity, quota snapshots, and known costs in
 `~/.ai-usage/usage.csv`, without submitting prompts or creating model turns.
